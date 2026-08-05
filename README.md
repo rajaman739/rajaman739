@@ -1,63 +1,115 @@
 # Aman Raj
 
-**Software Engineering | Java Backend Development | Spring Boot | Artificial Intelligence**
+**Software Engineering • Java Backend Development • Spring Boot • Artificial Intelligence**
 
 B.Tech Computer Science and Engineering (Blockchain Technology)  
-SRM Institute of Science and Technology (2023–2027)
+**SRM Institute of Science and Technology** (2023–2027)
 
-- 🎓 CGPA: **8.32/10**
-- 💻 Interested in Backend Development, Artificial Intelligence, and Full Stack Web Development
-- 🌱 Currently learning Data Structures & Algorithms, Spring Boot, and System Design
-- 🎯 Seeking Software Engineering Internship and Full-Time Opportunities
+**CGPA:** 8.32 / 10
+
+---
+
+## About Me
+
+I am a Computer Science student with an interest in backend development, software engineering, artificial intelligence, and full-stack web development.
+
+Currently, I am focused on improving my understanding of Data Structures & Algorithms, Spring Boot, System Design, and building real-world Java applications.
 
 ---
 
 ## Technical Skills
 
-### Languages
-Java • Python • C • JavaScript
+### Programming Languages
 
-### Backend
-Spring Boot • REST APIs • JDBC • JPA (Hibernate)
+- Java
+- Python
+- C
+- JavaScript
 
-### Frontend
-HTML • CSS • JavaScript • React.js • Tailwind CSS
+### Backend Development
 
-### Databases
-MySQL
+- Spring Boot
+- REST APIs
+- JDBC
+- JPA (Hibernate)
 
-### Core CS
-Data Structures & Algorithms • Object-Oriented Programming • Database Management Systems • Operating Systems • Computer Networks
+### Frontend Development
+
+- HTML
+- CSS
+- JavaScript
+- React.js
+- Tailwind CSS
+
+### Database
+
+- MySQL
+
+### Core Computer Science
+
+- Data Structures & Algorithms
+- Object-Oriented Programming
+- Database Management Systems
+- Operating Systems
+- Computer Networks
 
 ### AI & Machine Learning
-Machine Learning • Prompt Engineering • Generative AI
+
+- Machine Learning
+- Prompt Engineering
+- Generative AI
 
 ### Tools
-Git • GitHub • Maven • Postman • IntelliJ IDEA • VS Code
+
+- Git
+- GitHub
+- IntelliJ IDEA
+- VS Code
+- Maven
+- Postman
 
 ---
 
 ## Projects
 
 ### Attendance Management System
-Java, Spring Boot, MySQL
+
+**Tech Stack:** Java, Spring Boot, MySQL, HTML, CSS
+
+A full-stack attendance management application for educational institutions.
+
+**Features**
 
 - Student & Faculty Authentication
 - Attendance Management
-- REST API Integration
+- REST APIs
 - CRUD Operations
+- MySQL Integration
 - MVC Architecture
+
+**Repository**
+
+👉 https://github.com/rajaman739/Attendance-Management-System
 
 ---
 
 ### AgriIntel AI
-Python, Streamlit, Machine Learning
 
-- Crop Recommendation System
-- Machine Learning Prediction Model
-- Top-5 Crop Recommendation
+**Tech Stack:** Python, Streamlit, Machine Learning
+
+A machine learning application that recommends suitable crops based on soil nutrients and environmental conditions.
+
+**Features**
+
+- Crop Recommendation
+- Top-5 Predictions
 - Interactive Dashboard
+- Machine Learning Model
 - Data Visualization
+
+**Repository**
+
+👉 https://github.com/rajaman739/AgriIntel-AI
 
 ---
 
@@ -70,18 +122,35 @@ Python, Streamlit, Machine Learning
 
 ---
 
-## Connect
+## Interests
 
-- **Portfolio:** https://aman739-portfolio.vercel.app
-- **LinkedIn:** https://www.linkedin.com/in/amanraj7399/
-- **GitHub:** https://github.com/rajaman739
-- **Email:** amanofficial3255@gmail.com
+- Software Engineering
+- Backend Development
+- Artificial Intelligence
+- Machine Learning
+- Full Stack Development
+- Cloud Computing
 
 ---
 
-## GitHub Statistics
+## Connect
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rajaman739&show_icons=true&theme=default&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajaman739&layout=compact&theme=default&hide_border=true" />
-</p>
+**Portfolio**
+
+https://aman739-portfolio.vercel.app
+
+**LinkedIn**
+
+https://www.linkedin.com/in/amanraj7399/
+
+**GitHub**
+
+https://github.com/rajaman739
+
+**Email**
+
+amanofficial3255@gmail.com
+
+---
+
+> *"Always learning, always building."*
